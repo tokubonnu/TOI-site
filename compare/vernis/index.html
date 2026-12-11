@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9LFDS0VE7T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function(){
+    var internal = false, q = null;
+    try { q = new URLSearchParams(location.search).get('internal'); } catch (e) {}
+    try {
+      if (q === '1') localStorage.setItem('toi_internal', '1');
+      else if (q === '0') localStorage.removeItem('toi_internal');
+      internal = localStorage.getItem('toi_internal') === '1';
+    } catch (e) {}
+    if (q === '1') internal = true;
+    try { if (navigator.webdriver || location.hostname !== 'toi.bibon.net') internal = true; } catch (e) {}
+    window.TOI_INTERNAL = internal;
+    var PAGE = "https://toi.bibon.net/compare/vernis/", UTM = {"utm_source": {"threads": 1, "instagram": 1}, "utm_medium": {"social": 1}, "utm_campaign": {"konya_no_toi": 1}}, EVENTS = {"draw_start": 1, "reading_complete": 1, "reading_abort": 1, "aff_view": 1, "aff_click": 1, "compare_view": 1}, ENUMS = {"spread": {"today": 1, "yesno": 1, "choice": 1, "ppf": 1, "hex": 1}, "skipped": {"yes": 1, "no": 1}, "slot": {"deep": 1, "mid": 1}, "pid": {"7674": 1, "8084": 1}, "placement": {"result": 1, "compare": 1}, "traffic_type": {"internal": 1}}, NUMS = {"cards": [1, 10]}, HAS = Object.prototype.hasOwnProperty;
+    function utmOnly(search){
+      var o = new URLSearchParams(), s;
+      try { s = new URLSearchParams(search); } catch (e) { return ''; }
+      for (var k in UTM) { if (HAS.call(UTM, k)) { var v = s.get(k); if (v !== null && HAS.call(UTM[k], v)) o.set(k, v); } }
+      return o.toString();
+    }
+    function originOnly(u){ try { var x = new URL(u); return /^https?:$/.test(x.protocol) ? x.origin + '/' : ''; } catch (e) { return ''; } }
+    function okValue(k, v){
+      if (HAS.call(ENUMS, k)) return typeof v === 'string' && HAS.call(ENUMS[k], v);
+      if (HAS.call(NUMS, k)) return typeof v === 'number' && v % 1 === 0 && v >= NUMS[k][0] && v <= NUMS[k][1];
+      if (k === 'card_ids') return typeof v === 'string' && /^[0-9]{1,2}(-[0-9]{1,2}){0,9}$/.test(v) && v.split('-').every(function(n){ return +n <= 77; });
+      return false;
+    }
+    window.toiCleanUrl = function(search){ var qs = utmOnly(search); return PAGE + (qs ? '?' + qs : ''); };
+    window.toiTrack = function(name, params){
+      try {
+        if (!HAS.call(EVENTS, String(name))) return;
+        var p = {}, k, src = params || {};
+        for (k in src) { if (HAS.call(src, k) && okValue(k, src[k])) p[k] = src[k]; }
+        if (internal) p.traffic_type = 'internal';
+        gtag('event', name, p);
+      } catch (e) {}
+    };
+    var base = { page_location: window.toiCleanUrl(location.search) };
+    if (document.referrer) base.page_referrer = originOnly(document.referrer);
+    if (internal) base.traffic_type = 'internal';
+    gtag('set', base);
+    window.TOI_GA_CONFIG = base;
+  })();
+  gtag('js', new Date());
+  gtag('config', 'G-9LFDS0VE7T', window.TOI_GA_CONFIG || {});
+</script>
+<!-- /GA4 -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>電話占いヴェルニの料金と初回特典｜1分180円から・登録特典4,000円分 ｜ TOI 問いのタロット</title>
+<meta name="description" content="電話占いヴェルニは、電話の鑑定が1分180円〜600円（税込）。新規登録で無料ポイント4,000円分、初回の先払い5,000円以上でポイント2倍。2026年12月6日に公式サイトで確かめた料金・特典・支払い方法です（広告を含みます）。">
+<meta property="og:title" content="電話占いヴェルニの料金と初回特典｜1分180円から・登録特典4,000円分 ｜ TOI 問いのタロット">
+<meta property="og:description" content="電話占いヴェルニは、電話の鑑定が1分180円〜600円（税込）。新規登録で無料ポイント4,000円分、初回の先払い5,000円以上でポイント2倍。2026年12月6日に公式サイトで確かめた料金・特典・支払い方法です（広告を含みます）。">
+<meta property="og:image" content="https://toi.bibon.net/assets/img/ogp_default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://toi.bibon.net/compare/vernis/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TOI">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="電話占いヴェルニの料金と初回特典｜1分180円から・登録特典4,000円分 ｜ TOI 問いのタロット">
+<meta name="twitter:description" content="電話占いヴェルニは、電話の鑑定が1分180円〜600円（税込）。新規登録で無料ポイント4,000円分、初回の先払い5,000円以上でポイント2倍。2026年12月6日に公式サイトで確かめた料金・特典・支払い方法です（広告を含みます）。">
+<meta name="twitter:image" content="https://toi.bibon.net/assets/img/ogp_default.jpg">
+<link rel="canonical" href="https://toi.bibon.net/compare/vernis/">
+<meta name="theme-color" content="#08070f">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css?v=1796999360">
+<link rel="stylesheet" href="/assets/css/card.css?v=1796999360">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://toi.bibon.net/"},{"@type":"ListItem","position":2,"name":"相談先の選び方","item":"https://toi.bibon.net/compare/"},{"@type":"ListItem","position":3,"name":"ヴェルニの料金と初回特典","item":"https://toi.bibon.net/compare/vernis/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"電話占いヴェルニの料金と初回特典","description":"電話占いヴェルニは、電話の鑑定が1分180円〜600円（税込）。新規登録で無料ポイント4,000円分、初回の先払い5,000円以上でポイント2倍。2026年12月6日に公式サイトで確かめた料金・特典・支払い方法です（広告を含みます）。","image":"https://toi.bibon.net/assets/img/ogp_default.jpg","inLanguage":"ja","datePublished":"2026-12-06","dateModified":"2026-12-06","author":{"@type":"Organization","name":"B.B.T","url":"https://toi.bibon.net/"},"publisher":{"@type":"Organization","name":"B.B.T","url":"https://toi.bibon.net/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://toi.bibon.net/compare/vernis/"},"isPartOf":{"@type":"WebSite","name":"TOI 問いのタロット","url":"https://toi.bibon.net/"}}</script>
+</head>
+<body class="cp-body">
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<header class="cp-head">
+  <a href="/" class="cp-logo-link" aria-label="TOI ホーム"><img src="/assets/img/logo.webp" alt="TOI" class="cp-logo"></a>
+  <nav class="cp-nav" aria-label="サイト内"><a href="/">カードを引く</a><a href="/cards/">カードの意味一覧</a><a href="/about.html">このタロットについて</a></nav>
+</header>
+<main class="cp-wrap">
+  <nav class="cp-crumb" aria-label="パンくず"><a href="/">ホーム</a><span>›</span><a href="/compare/">相談先の選び方</a><span>›</span><span aria-current="page">ヴェルニの料金と初回特典</span></nav>
+  <p class="cmp-pr-note"><span class="cmp-pr-badge">［PR］</span>このページには広告（アフィリエイト）が含まれます。下のリンクから登録があると、TOI に紹介料が入ります。</p>
+  <article class="cp-article">
+    <h1 class="cp-h1 cp-h1-hub">電話占い<wbr>ヴェルニの<wbr>料金と<wbr>初回特典</h1>
+    <p class="cp-p">電話の鑑定は1分180円から600円（税込）。新規登録すると、無料ポイント4,000円分がもらえます。</p>
+
+    <section class="cmp-co">
+      <h2 class="cmp-name">2026年12月6日時点の<wbr>料金と<wbr>特典</h2>
+      <dl class="cmp-dl"><div class="cmp-row"><dt>電話の鑑定料金</dt><dd>1分180円〜600円（税込）。占い師ごとに、20円きざみの22段階で決まっています。</dd></div><div class="cmp-row"><dt>数え方</dt><dd>占い師とつながった時から、1分単位。</dd></div><div class="cmp-row"><dt>新規登録特典</dt><dd>今すぐ使える無料ポイント4,000円分（公式の表記のまま）。</dd></div><div class="cmp-row"><dt>初回の先払い</dt><dd>5,000円以上買うと、ポイント2倍（公式の表記のまま）。</dd></div><div class="cmp-row"><dt>登録料</dt><dd>無料。</dd></div><div class="cmp-row"><dt>通話料</dt><dd>無料（フリーダイヤル。固定電話・携帯電話とも）。</dd></div></dl>
+      <p class="cmp-src">出典（2026年12月6日に確認）：vernis.co.jp の<a href="https://vernis.co.jp/pay_guide.php" target="_blank" rel="nofollow noopener">料金案内と支払い方法</a>・<a href="https://vernis.co.jp/newprivilege.php" target="_blank" rel="nofollow noopener">新規登録特典紹介</a>。料金・特典は変わることがあります。最新は公式の案内でご確認ください。</p>
+      <div class="cmp-go" data-slot="deep" data-pid="7674" data-name="電話占いヴェルニ"></div>
+    </section>
+
+    <h2 class="cp-h2">電話の<wbr>料金は、<wbr>1分の<wbr>料金 × 話した<wbr>分数</h2>
+    <p class="cp-p">1分の料金は占い師ごとに違います。同じ20分でも、選ぶ占い師で金額が変わります。</p>
+    <p class="vp-cap">鑑定料金の目安（税込・通話料はかかりません）</p>
+    <div class="vp-scroll"><table class="vp-table">
+      <thead><tr><th>1分の料金</th><th>10分</th><th>20分</th><th>30分</th></tr></thead>
+      <tbody><tr><th>1分180円</th><td>1,800円</td><td>3,600円</td><td>5,400円</td></tr><tr><th>1分300円</th><td>3,000円</td><td>6,000円</td><td>9,000円</td></tr><tr><th>1分600円</th><td>6,000円</td><td>12,000円</td><td>18,000円</td></tr></tbody>
+    </table></div>
+    <p class="cp-p cp-p-dim">180円と600円は公式の料金帯の下と上、300円は間の一例です。祈祷料やお心付けは要らない、と公式の料金案内にあります。</p>
+
+    <h2 class="cp-h2">新規登録の<wbr>特典は<wbr>2つ</h2>
+    <ul class="cmp-ul vp-ul">
+      <li>特典1：今すぐ使える無料ポイント4,000円分</li>
+      <li>特典2：初回の先払いで5,000円以上買うと、ポイント2倍</li>
+    </ul>
+    <p class="cp-p">2026年12月6日に見た公式の特典のページには、対象になる条件や使える期限までは書かれていませんでした。使う前に、登録の画面と公式の案内で確かめてください。</p>
+    <p class="cp-p cp-p-dim">利用規約には、新規登録かどうかを確かめるため、退会のあと1年間は記録を残すと書かれています。</p>
+
+    <h2 class="cp-h2">先払いは<wbr>ポイントが<wbr>付き、<wbr>後払いは<wbr>付かない</h2>
+    <p class="cp-p">払い方は、先にポイントを買う「先払い」と、使った分をあとで払う「後払い」の2通りです。</p>
+    <p class="vp-cap">先払いで付くポイント（Amazon Pay・クレジット・コンビニ・銀行振込・atone）</p>
+    <div class="vp-scroll"><table class="vp-table">
+      <thead><tr><th>買う金額</th><th>もらえるポイント</th><th>うち、おまけ</th></tr></thead>
+      <tbody><tr><th>3,000円</th><td>3,000pt</td><td>なし</td></tr><tr><th>5,000円</th><td>5,500pt</td><td>500円分</td></tr><tr><th>10,000円</th><td>11,500pt</td><td>1,500円分</td></tr><tr><th>30,000円</th><td>34,500pt</td><td>4,500円分</td></tr><tr><th>50,000円</th><td>57,500pt</td><td>7,500円分</td></tr></tbody>
+    </table></div>
+    <p class="cp-p cp-p-dim">BitCash・Yahoo!ウォレット・楽天ペイ・キャリア決済・au PAY では付き方が違い、おまけは10,000円から付きます。買ったポイントの有効期間は、購入日から180日です（利用規約）。</p>
+    <h3 class="cp-h3">後払いで<wbr>気をつけること</h3>
+    <ul class="cmp-ul vp-ul">
+      <li>おまけのポイントは付きません。</li>
+      <li>支払いは、使った日を含めて4日以内（利用規約）。</li>
+      <li>使える額に上限があります。クレジットカードの自動精算を登録すると、初めてでも2万円まで。払った実績に応じて、最大5万円まで上がります（よくある質問）。</li>
+      <li>上限に届くと、鑑定の途中でも電話が切れます（よくある質問）。</li>
+    </ul>
+
+    <h2 class="cp-h2">メールと<wbr>チャットの<wbr>料金</h2>
+    <p class="cp-p">メールの鑑定料金は、占い師の鑑定料金に応じて変わる、と公式の料金案内にあります。上の1分あたりの料金は、メールには当てはまりません。</p>
+    <p class="cp-p">チャットの料金は、2026年12月6日に見た公式の料金案内には載っていませんでした。占い師ごとのページで確かめてください。</p>
+
+    <h2 class="cp-h2">登録する<wbr>前に</h2>
+    <p class="cp-p">登録は無料です。18歳未満の方と高校生は、入会を断られることがあります（利用規約）。</p>
+    <p class="cp-p">話す前に、何分まで・いくらまでを決めてメモしておくと、料金を見ながら相談できます。何を聞くかの整理は「<a class="cp-inline" href="/before-consult/">相談する前に整理しておくこと</a>」に5つ並べています。</p>
+    <p class="cp-p">TOI が提携しているもう1社、デスティニーとの並びは「<a class="cp-inline" href="/compare/">相談先の選び方</a>」（広告を含みます）にあります。</p>
+
+    <h2 class="cp-h2">出典</h2>
+    <p class="cp-p cp-p-dim">どれも2026年12月6日に、電話占いヴェルニの公式サイトで読んだものです。</p>
+    <ul class="cmp-ul vp-ul vp-src"><li><a href="https://vernis.co.jp/pay_guide.php" target="_blank" rel="nofollow noopener">料金案内と支払い方法</a>（https://vernis.co.jp/pay_guide.php）</li><li><a href="https://vernis.co.jp/newprivilege.php" target="_blank" rel="nofollow noopener">新規登録特典紹介</a>（https://vernis.co.jp/newprivilege.php）</li><li><a href="https://vernis.co.jp/yokuaru.php" target="_blank" rel="nofollow noopener">よくある質問</a>（https://vernis.co.jp/yokuaru.php）</li><li><a href="https://vernis.co.jp/kiyaku0.php" target="_blank" rel="nofollow noopener">利用規約</a>（https://vernis.co.jp/kiyaku0.php）</li></ul>
+
+    <div class="cp-cta">
+      <a class="cp-btn" href="/">カードを引きに行く ›</a>
+      <a class="cp-btn cp-btn-ghost" href="/compare/">相談先の選び方</a>
+    </div>
+  </article>
+</main>
+<script src="/assets/js/compare.js?v=1796999360"></script>
+<footer class="cp-foot">
+  <p>カードの絵柄は、パメラ・コールマン・スミスが描き1909〜1910年に公開された原典のスキャン（パブリックドメイン）を使用しています。</p>
+  <p class="cp-foot-nav"><a href="/">TOI 問いのタロット</a> ／ <a href="/cards/">カードの意味一覧</a> ／ <a href="/about.html">このタロットについて・免責</a></p>
+  <p class="cp-copy">© B.B.T</p>
+</footer>
+<script src="/assets/js/fx.js?v=1796999360"></script>
+</body>
+</html>
